@@ -1,0 +1,14 @@
+packages:
+  - apps/*
+  - packages/*
+
+# pnpm's default, written out on purpose. If an Expo app has trouble with isolated installs, switch to `hoisted`
+# here (pnpm reads nodeLinker only from this file, not from .npmrc).
+nodeLinker: isolated
+
+# Shared dependency ranges, referenced as "catalog:" in package.json files.
+# Add with `pnpm add <pkg> --save-catalog`; versions are resolved at install time, never typed by hand.
+catalog: {}
+
+# Dependencies allowed to run install scripts. Add only what the person approves (`pnpm approve-builds`).
+allowBuilds: {}

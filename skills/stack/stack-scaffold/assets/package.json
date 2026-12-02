@@ -1,0 +1,23 @@
+{
+  "name": "{{project}}",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@{{pnpm-version}}",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "check-types": "turbo run check-types",
+    "env:generate": "turbo run env:generate",
+    "dev:web": "turbo run dev --filter={{scope}}/web",
+    "dev:server": "turbo run dev --filter={{scope}}/server",
+    "dev:native": "turbo run dev --filter={{scope}}/native",
+    "dev:backend": "turbo run dev --filter={{scope}}/backend",
+    "db:generate": "pnpm --filter {{scope}}/db db:generate",
+    "db:migrate": "pnpm --filter {{scope}}/db db:migrate",
+    "db:push": "pnpm --filter {{scope}}/db db:push",
+    "db:studio": "pnpm --filter {{scope}}/db db:studio"
+  }
+}

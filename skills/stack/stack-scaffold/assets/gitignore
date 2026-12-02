@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+dist/
+.output/
+.next/
+.turbo/
+.vercel/
+.netlify/
+.wrangler/
+.expo/
+coverage/
+*.tsbuildinfo
+
+# Env: local values and secrets. .env.schema and secret-free .env.<env> files are committed.
+.env
+.env.local
+.env.*.local
+
+# Local Convex deployment state
+.convex/
+
+# OS and logs
+.DS_Store
+*.log
